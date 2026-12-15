@@ -1,0 +1,15 @@
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/bin/Debug/net8.0/PackingApp.Shared.deps.json
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/bin/Debug/net8.0/PackingApp.Shared.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/bin/Debug/net8.0/PackingApp.Shared.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/bin/Debug/net8.0/PackingApp.Core.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/bin/Debug/net8.0/PackingApp.Core.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.csproj.AssemblyReference.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.AssemblyInfoInputs.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.AssemblyInfo.cs
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.csproj.CoreCompileInputs.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.csproj.CopyComplete
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/refint/PackingApp.Shared.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/PackingApp.Shared.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Shared/obj/Debug/net8.0/ref/PackingApp.Shared.dll

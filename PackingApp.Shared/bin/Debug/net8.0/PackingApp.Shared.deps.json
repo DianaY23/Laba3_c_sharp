@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PackingApp.Shared/1.0.0": {
+        "dependencies": {
+          "PackingApp.Core": "1.0.0"
+        },
+        "runtime": {
+          "PackingApp.Shared.dll": {}
+        }
+      },
+      "PackingApp.Core/1.0.0": {
+        "runtime": {
+          "PackingApp.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PackingApp.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PackingApp.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
