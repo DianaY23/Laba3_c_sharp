@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "d6a6eVFwy98ecxp8d8wiTtV+vXpbbpBC0j/XMqNrLIM=",
+  "Source": "PackingApp.ComputeService",
+  "BasePath": "_content/PackingApp.ComputeService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
