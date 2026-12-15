@@ -1,0 +1,15 @@
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/bin/Debug/net8.0/PackingApp.Persistence.deps.json
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/bin/Debug/net8.0/PackingApp.Persistence.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/bin/Debug/net8.0/PackingApp.Persistence.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/bin/Debug/net8.0/PackingApp.Core.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/bin/Debug/net8.0/PackingApp.Core.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.csproj.AssemblyReference.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.AssemblyInfoInputs.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.AssemblyInfo.cs
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.csproj.CoreCompileInputs.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.csproj.CopyComplete
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/refint/PackingApp.Persistence.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/PackingApp.Persistence.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Persistence/obj/Debug/net8.0/ref/PackingApp.Persistence.dll
