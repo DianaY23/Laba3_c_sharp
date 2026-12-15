@@ -1,0 +1,71 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PackingApp.Desktop.MainWindow"
+        Title="Островная оптимизация — упаковка квадратов"
+        Width="1280" Height="900" MinWidth="1000" MinHeight="700">
+  <Grid RowDefinitions="Auto,*" ColumnDefinitions="360,*" Margin="14">
+    <StackPanel Grid.Row="0" Grid.ColumnSpan="2" Spacing="4" Margin="0,0,0,12">
+      <TextBlock Text="Упаковка квадратов: островная генетическая оптимизация" FontSize="22" FontWeight="Bold"/>
+      <TextBlock Text="" Foreground="Gray"/>
+    </StackPanel>
+
+    <ScrollViewer Grid.Row="1" Grid.Column="0">
+      <StackPanel Spacing="9" Margin="0,0,12,0">
+        <TextBlock Text="Вычислительные серверы (по одному URL в строке)" FontWeight="SemiBold"/>
+        <TextBox x:Name="ServersBox" AcceptsReturn="True" Text="http://localhost:5260&#xA;http://localhost:5261" Height="76" TextWrapping="Wrap"/>
+        <Button x:Name="CheckButton" Content="Проверить серверы" Click="CheckServers_Click"/>
+        <TextBlock x:Name="ServersStatus" Text="Серверы ещё не проверены" TextWrapping="Wrap"/>
+        <Separator/>
+        <TextBlock Text="Параметры задачи" FontWeight="SemiBold"/>
+        <TextBlock Text="Количество квадратов"/>
+        <TextBox x:Name="CountBox" Text="18"/>
+        <TextBlock Text="Количество квадратов со сторонами 1, 2, 3"/>
+        <TextBox x:Name="CountsBox" Text="6,6,6"/>
+        <TextBlock Text="Размер популяции на остров"/>
+        <TextBox x:Name="PopulationBox" Text="60"/>
+        <TextBlock Text="Поколений за один обмен"/>
+        <TextBox x:Name="StepBox" Text="20"/>
+        <TextBlock Text="Число раундов"/>
+        <TextBox x:Name="RoundsBox" Text="30"/>
+        <TextBlock Text="Частота миграции (раундов)"/>
+        <TextBox x:Name="MigrationBox" Text="3"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <Button x:Name="StartButton" Content="Старт" Click="Start_Click"/>
+          <Button x:Name="StopButton" Content="Стоп" Click="Stop_Click" IsEnabled="False"/>
+        </StackPanel>
+        <Separator/>
+        <TextBlock Text="Сохранение / продолжение" FontWeight="SemiBold"/>
+        <TextBox x:Name="SaveNameBox" Watermark="Имя задачи"/>
+        <StackPanel Orientation="Horizontal" Spacing="6">
+          <Button Content="Сохранить" Click="Save_Click"/>
+          <Button Content="Обновить список" Click="RefreshSaved_Click"/>
+        </StackPanel>
+        <ComboBox x:Name="SavedRunsBox"/>
+        <Button Content="Загрузить и продолжить" Click="Load_Click"/>
+        <TextBlock x:Name="StatusText" Text="Готово" TextWrapping="Wrap"/>
+      </StackPanel>
+    </ScrollViewer>
+
+    <Grid Grid.Row="1" Grid.Column="1" RowDefinitions="Auto,190,*,Auto" Margin="12,0,0,0">
+      <Border BorderBrush="Gray" BorderThickness="1" Padding="12" CornerRadius="6">
+        <StackPanel>
+          <TextBlock Text="Лучшее найденное решение" FontSize="17" FontWeight="SemiBold"/>
+          <TextBlock x:Name="BestText" Text="Площадь: —" FontSize="16"/>
+          <TextBlock x:Name="GenerationText" Text="Поколение: 0"/>
+        </StackPanel>
+      </Border>
+
+      <Border Grid.Row="1" Margin="0,10,0,0" BorderBrush="Gray" BorderThickness="1" CornerRadius="6" Padding="8">
+        <Grid RowDefinitions="Auto,*">
+          <TextBlock Text="Динамика площади упаковки" FontWeight="SemiBold"/>
+          <Canvas x:Name="FitnessCanvas" Grid.Row="1" Height="155" MinHeight="145" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" ClipToBounds="True"/>
+        </Grid>
+      </Border>
+
+      <ScrollViewer Grid.Row="2" Margin="0,10">
+        <Canvas x:Name="PackingCanvas" Width="700" Height="600" Background="#FFF8F4E8"/>
+      </ScrollViewer>
+      <TextBlock Grid.Row="3" x:Name="LogText" Text="Острова ещё не запущены" TextWrapping="Wrap" MaxHeight="90"/>
+    </Grid>
+  </Grid>
+</Window>
