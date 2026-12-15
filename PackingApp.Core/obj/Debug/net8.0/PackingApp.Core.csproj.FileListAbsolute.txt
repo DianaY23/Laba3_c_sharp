@@ -1,0 +1,11 @@
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/bin/Debug/net8.0/PackingApp.Core.deps.json
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/bin/Debug/net8.0/PackingApp.Core.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/bin/Debug/net8.0/PackingApp.Core.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/PackingApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/PackingApp.Core.AssemblyInfoInputs.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/PackingApp.Core.AssemblyInfo.cs
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/PackingApp.Core.csproj.CoreCompileInputs.cache
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/PackingApp.Core.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/refint/PackingApp.Core.dll
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/PackingApp.Core.pdb
+/Users/dianayudina/Desktop/PackingIslandSolution 4/PackingApp.Core/obj/Debug/net8.0/ref/PackingApp.Core.dll
